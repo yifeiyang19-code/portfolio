@@ -1,0 +1,66 @@
+Room 2, capture time 19.600 seconds
+=== PERSONALIZATION ===
+
+Observed
+  Previous room:         2 E | 1 R | 1 ! | 1 +
+  Environment openness: 90%
+
+  HP: 10/10        Ammo: 6/6
+  Clear time: 17.6s    Damage taken: 0
+
+  Weapon use: no attacks observed
+  Sentinel response: 3/3 warnings    Hit by R: 0
+
+Reasoning
+  Baseline Dungeon Master: INCREASE_CHALLENGE
+
+  - Player successfully responded to most Sentinel warnings, so
+    additional ranged positioning pressure is appropriate.
+
+Baseline -> Personalized next dungeon
+                Baseline   Personalized
+  Chasers:          3              2
+  Sentinels:        2              3
+  Hazards:          2              2
+  Vitality:         1              1
+  Complexity:    0.80           0.80
+
+Personalization applied:
+  Player-specific knowledge changed the next dungeon.
+
+Press any key to enter the next room...
+
+
+Room 3, capture time 52.404 seconds
+=== PERSONALIZATION ===
+
+Observed
+  Previous room:         2 E | 3 R | 2 ! | 1 +
+  Environment openness: 92%
+
+  HP: 5/10        Ammo: 6/6
+  Clear time: 32.8s    Damage taken: 5
+
+  Melee usage:   100%    Hit rate: 100%
+  Handgun usage:   0%    Hit rate:   0%
+  Sentinel response: 4/7 warnings    Hit by R: 3
+
+Reasoning
+  Baseline Dungeon Master: INCREASE_CHALLENGE
+
+  - Player entered a resource-critical state, so the personalization
+    layer reduces ranged and hazard pressure while increasing recovery
+    support.
+
+Baseline -> Personalized next dungeon
+                Baseline   Personalized
+  Chasers:          3              3
+  Sentinels:        2              1
+  Hazards:          2              1
+  Vitality:         1              2
+  Complexity:    0.80           0.65
+
+Personalization applied:
+  Player-specific knowledge changed the next dungeon.
+
+Press any key to enter the next room...
